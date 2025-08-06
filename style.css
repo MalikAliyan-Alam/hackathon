@@ -1,0 +1,159 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    font-family: "Poppins", sans-serif;
+    
+}
+
+.navba{
+    background-color: #2d2d2d    ;
+}
+
+.navbtn{
+    background-color: #AC6CFF;
+    color: white;
+}
+
+.navsignin{
+    color: #AC6CFF;
+}
+
+.hero{
+    background-color: #2d2d2d;
+}
+
+.heroh1{
+    color: White !important;
+    font-size: 59px;
+}
+
+.heroh1 span{
+    color: #AC6CFF;
+}
+
+.herobtn1{
+    border-radius: 16px;
+    background-color: #AC6CFF;
+}
+.herobtn2{
+    border-radius: 16px;
+    color: #AC6CFF;
+    background-color: #fff;
+}
+
+.trust{
+    background-color: #AC6CFF;
+}
+
+.services{
+    background-color: #2F1C48;
+}
+
+.cards{
+    background-color: #AC6CFF;
+    border-radius: 16px;
+}
+
+.choose{
+    background-color: #2d2d2d;
+}
+
+.chooseh1{
+    font-size: 48px;
+}
+
+.choosebtn{
+    background-color: #AC6CFF;
+    border-radius: 16px;
+    border: none;
+}
+
+.tech{
+    background-color: #2B2038;
+}
+
+.test{
+    background-color: #2C2E33;
+}
+
+.testcard{
+    background-color: #AC6CFF;
+    border-radius: 16px;
+}
+
+.plans{
+    background-color: #AC6CFF;
+}
+
+.plancard{
+    background-color: #2F1C48;
+    border-radius: 26px;
+}
+
+.planprice{
+    color: #AC6CFF;
+}
+
+.planbtn{
+    border-radius: 16px;
+    background-color: #AC6CFF;
+    color: white;
+    border: none;
+}
+
+.standout{
+    background-color: #2F1C48;
+}
+
+footer{
+    background-color: #2C2E33;
+}
+
+.footerpara{
+    color: #AC6CFF;
+}
+
+.footli{
+    margin-bottom: 20px;
+    
+}
+ 
+.fancy-link ul li a{
+    position: relative;
+    color: black;
+    text-decoration: none;
+}
+.fancy-link ul li a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 0%;
+    height: 2px;
+    background-color: #000;
+    transition: width 0.3s;
+}
+
+.fancy-link ul li a:hover::after{
+    width: 100%;
+}
+
+@media (max-width:768px){
+    .chooseh1{
+        font-size: 30px;
+    }
+
+    .heroh1{
+        font-size: 40px;
+    }
+
+    .imgexper{
+        margin-left:30%;
+        margin-bottom: 20px;
+    }
+
+    #special{
+        padding-left: 15px;  
+    }
+}
